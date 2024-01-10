@@ -7,7 +7,7 @@
 **A:** The timeout for each proxy is 3 seconds for all protocols.
 
 **Q: Where do you get the proxies from?**  
-**A:** The proxies used in this project are sourced from various open-source repositories on GitHub and other projects that offer their services for free. Some of the data sources include:
+**A:** The proxies used in this project are sourced from various open-source repositories on GitHub and other projects. Some of the data sources include:
 
 1. HTTP:
     - [TheSpeedX's "PROXY-List" repository](https://github.com/TheSpeedX/PROXY-List) / [RAW](https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt)
@@ -32,5 +32,8 @@
 
 If you would like to add a new source, please add a issue or contact me via email at [santiago@casals.ar](mailto:santiago@casals.ar).
 
-## ☕ Buy me a coffee! [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/santicsls)
-> A small donation will contribute to the maintenance of my public projects!
+## ☁️ Official Website
+Apart from the repository links, there is a website where the proxies are updated every time a new one is found. Check it at: [https://proxy.casals.ar](https://proxy.casals.ar)
+
+## ☕ Buy me a coffee [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/santicsls)
+A small donation will contribute to the maintenance of my public projects!
